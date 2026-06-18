@@ -1,0 +1,175 @@
+/* ── Dark theme overrides for Radix-based dcc.Dropdown ── */
+
+/* Outer wrapper */
+.dash-dropdown-wrapper {
+    background-color: #3D3D3D !important;
+    border: 1px solid #404040 !important;
+    border-radius: 8px !important;
+}
+
+/* The button element inside */
+.dash-dropdown-wrapper button {
+    background-color: #3D3D3D !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* The visible clickable control itself */
+.dash-dropdown {
+    background-color: #3D3D3D !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    width: 100%;
+}
+
+.dash-dropdown:focus,
+.dash-dropdown:hover {
+    background-color: #3D3D3D !important;
+    outline: none !important;
+}
+
+/* Selected value text */
+.dash-dropdown-value,
+.dash-dropdown-value-item {
+    color: #FFFFFF !important;
+}
+
+/* Dropdown arrow icon */
+.dash-dropdown-trigger-icon {
+    stroke: #FFFFFF !important;
+}
+
+/* ── DROPDOWN CONTENT (THE POPUP) ── */
+
+/* Main dropdown content container */
+.dash-dropdown-content {
+    background-color: #3D3D3D !important;
+    border: 1px solid #404040 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Also target Radix popper wrapper */
+[data-radix-popper-content-wrapper] {
+    background-color: #3D3D3D !important;
+    border: 1px solid #404040 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+/* ── SEARCH INPUT ── */
+
+/* The search input wrapper */
+.dash-dropdown-search-container {
+    background-color: #3D3D3D !important;
+    padding: 8px !important;
+    border-bottom: 1px solid #404040 !important;
+    border: none !important;
+}
+
+/* Search input field */
+.dash-dropdown-wrapper input,
+.dash-dropdown-wrapper input[type="search"],
+.dash-dropdown-wrapper input[type="text"],
+.dash-dropdown-search-container input,
+.dash-dropdown-search-input,
+.dash-dropdown [type="search"],
+.dash-dropdown [type="text"] {
+    background-color: #2D2D2D !important;
+    color: #FFFFFF !important;
+    border: 1px solid #404040 !important;
+    border-radius: 4px !important;
+    padding: 6px 10px !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Search input focus */
+.dash-dropdown-wrapper input:focus,
+.dash-dropdown-wrapper input[type="search"]:focus,
+.dash-dropdown-wrapper input[type="text"]:focus,
+.dash-dropdown-search-container input:focus,
+.dash-dropdown-search-input:focus {
+    border: 1px solid #404040 !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Placeholder text */
+.dash-dropdown-wrapper input::placeholder,
+.dash-dropdown-search-container input::placeholder {
+    color: #888888 !important;
+}
+
+/* ── DROPDOWN ITEMS ── */
+
+/* Individual items */
+.dash-dropdown-item,
+[role="option"] {
+    background-color: #3D3D3D !important;
+    color: #FFFFFF !important;
+    padding: 8px 12px !important;
+    cursor: pointer !important;
+    border: none !important;
+    outline: none !important;
+}
+
+/* Hover state */
+.dash-dropdown-item:hover,
+[role="option"]:hover {
+    background-color: #4D4D4D !important;
+    color: #FFFFFF !important;
+}
+
+/* Selected/highlighted item */
+.dash-dropdown-item[data-highlighted],
+[role="option"][data-highlighted],
+.dash-dropdown-item[data-selected],
+[role="option"][data-selected] {
+    background-color: #505050 !important;
+    color: #FFFFFF !important;
+}
+
+/* Remove separators */
+.dash-dropdown-item + .dash-dropdown-item,
+[role="option"] + [role="option"] {
+    border-top: none !important;
+}
+
+/* ── SCROLL AREA ── */
+
+[data-radix-scroll-area-viewport] {
+    background-color: #3D3D3D !important;
+    border: none !important;
+}
+
+/* ── FORCE REMOVE ALL WHITE BORDERS ── */
+
+.dash-dropdown-wrapper * {
+    border-color: #404040 !important;
+}
+
+.dash-dropdown-content * {
+    border-color: #404040 !important;
+}
+
+.dash-dropdown-search-container {
+    border: none !important;
+    border-bottom: 1px solid #404040 !important;
+}
+
+.dash-dropdown-wrapper *:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Remove default browser styling */
+.dash-dropdown-wrapper input {
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+}
